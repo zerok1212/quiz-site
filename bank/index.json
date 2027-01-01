@@ -1,0 +1,12 @@
+{
+  "version": "2027-01-01",
+  "updated_at": "2027-01-01",
+  "months": [
+    {
+      "month": "2027-01",
+      "batch": "b1",
+      "file": "bank/2027-01/questions.json",
+      "count": 45
+    }
+  ]
+}
